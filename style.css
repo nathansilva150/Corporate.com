@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --primary-color: #000666;
+    --secondary-color: #f9f9f9;
+    --gray-text-color: #454652;
+    --secondary-button-color: #2B5BB5;
+    --logo-font-size: 2rem;
+    --button-font-size: 0.8rem;
+    --button-border-radius: 5px;
+    --semibold: 600;
+}
+
+body {
+    background-color: var(--secondary-color);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--secondary-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 14px;
+    border-bottom: 1px solid #C6C5D4;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    font-size: var(--button-font-size);
+}
+
+.button-header {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: var(--button-border-radius);
+    margin-left: auto;
+}
+
+.logo {
+    font-size: var(--logo-font-size);
+    color: var(--primary-color);
+    font-weight: bold;
+    padding-left: 0.5em;
+}
+
+.hamburguer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1875rem;
+    margin: 10px 0px 0px 2px;
+}
+
+.hamburguer-line {
+    width: 1.125rem;
+    height: 0.125rem;
+    background-color: var(--gray-text-color);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+    margin: 0 1rem;
+}
+
+.hero {
+    align-items: center;
+    padding: 6rem 1.25rem;
+}
+
+.hero h2 {
+    padding-bottom: 1rem;
+    font-size: 2rem;
+    color: var(--primary-color);
+    font-weight: bold;
+    text-align: center;
+}
+
+.hero p {
+    font-size: 1.125rem;
+    color: var(--gray-text-color);
+    font-weight: normal;
+    text-align: center;
+    line-height: 1.75rem;
+    padding-bottom: 2rem;
+}
+
+.main-buttons {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+}
+
+.button-inicie-agora {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.78rem 2rem;
+    border-radius: var(--button-border-radius);
+}
+
+.button-saiba-mais {
+    background-color: var(--secondary-color);
+    color: var(--secondary-button-color);
+    padding: 0.78rem 2rem;
+    border-radius: var(--button-border-radius);
+    box-shadow: inset 0 0 0 1px var(--secondary-button-color);
+}
+
+.about-us {
+    padding: 5rem 0;
+    gap: 16px;
+}
+
+.about-us h2 {
+    padding: 0 0.18rem;
+    font-size: 2rem;
+    font-weight: var(--semibold);
+    color: var(--primary-color);
+}
+
+.about-us p {
+    color: var(--gray-text-color);
+    font-size: 1rem;
+    line-height: 1.5rem;
+    padding-bottom: 16px;
+}
+
+.about-us img {
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 1px #C6C5D4;
+}
+
